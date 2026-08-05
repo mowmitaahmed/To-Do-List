@@ -1,5 +1,6 @@
 // CODE EXPLAINED channel
 
+// hello 
 // select the element 
 const clear = document.querySelector(".clear");
 const dateElement = document.getElementById("date");

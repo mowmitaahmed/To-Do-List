@@ -1,6 +1,6 @@
 // CODE EXPLAINED channel
 
-// hello 
+// hello world n8n
 // select the element 
 const clear = document.querySelector(".clear");
 const dateElement = document.getElementById("date");
